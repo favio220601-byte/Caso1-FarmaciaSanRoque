@@ -9,10 +9,16 @@ var farmacia = new Farmacia();
 farmacia.Suscribir(new AlertaCompras());
 farmacia.Suscribir(new AlertaRegente());
 
+// Ejecución original (misma salida que el código de partida)
 farmacia.Vender("Paracetamol 500 mg", 20, new DescuentoNormal());
 farmacia.Vender("Amoxicilina 500 mg", 10, new DescuentoTerceraEdad());
 farmacia.Vender("Paracetamol 500 mg", 8, new DescuentoSeguro());
 farmacia.Vender("Ibuprofeno 400 mg", 5, new DescuentoEmpleado());
+
+// Pruebas de los 2 cambios solicitados
+Console.WriteLine("\n--- Pruebas de cambios ---");
+farmacia.Suscribir(new AlertaDuena());
+farmacia.Vender("Ibuprofeno 400 mg", 30, new DescuentoConvenio());
 
 class Producto
 {
@@ -22,7 +28,9 @@ class Producto
     public int Minimo;
 }
 
+// ==========================================
 // PATRÓN 1: STRATEGY (Descuentos)
+// ==========================================
 interface IEstrategiaDescuento
 {
     string NombreTipo { get; }
@@ -57,7 +65,16 @@ class DescuentoEmpleado : IEstrategiaDescuento
     public decimal CalcularDescuento(decimal importe) => importe * 0.10m;
 }
 
+// Cambio 1: nuevo cliente CONVENIO (15%) sin tocar Farmacia.Vender
+class DescuentoConvenio : IEstrategiaDescuento
+{
+    public string NombreTipo => "CONVENIO";
+    public decimal CalcularDescuento(decimal importe) => importe * 0.15m;
+}
+
+// ==========================================
 // PATRÓN 2: OBSERVER (Alertas de stock bajo)
+// ==========================================
 interface IObservadorStock
 {
     void NotificarStockBajo(Producto producto);
@@ -75,6 +92,16 @@ class AlertaRegente : IObservadorStock
         Console.WriteLine($"  [Regente] Stock bajo de {p.Nombre}");
 }
 
+// Cambio 2: tercer aviso [Dueña] sin tocar la clase Farmacia
+class AlertaDuena : IObservadorStock
+{
+    public void NotificarStockBajo(Producto p) =>
+        Console.WriteLine($"  [Dueña] Atención: {p.Nombre} alcanzó stock crítico ({p.Stock})");
+}
+
+// ==========================================
+// CONTEXTO / SUJETO: Farmacia
+// ==========================================
 class Farmacia
 {
     private readonly List<Producto> productos = new List<Producto>
