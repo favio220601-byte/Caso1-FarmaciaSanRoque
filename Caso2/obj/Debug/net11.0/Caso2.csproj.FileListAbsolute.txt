@@ -1,0 +1,17 @@
+C:\Users\SCPC502\Desktop\Proyectos\caso1\caso2\bin\Debug\net11.0\Caso2.exe
+C:\Users\SCPC502\Desktop\Proyectos\caso1\Caso2\bin\Debug\net11.0\Caso2.deps.json
+C:\Users\SCPC502\Desktop\Proyectos\caso1\Caso2\bin\Debug\net11.0\Caso2.runtimeconfig.json
+C:\Users\SCPC502\Desktop\Proyectos\caso1\Caso2\bin\Debug\net11.0\Caso2.runtimeconfig.dev.json
+C:\Users\SCPC502\Desktop\Proyectos\caso1\caso2\bin\Debug\net11.0\Caso2.dll
+C:\Users\SCPC502\Desktop\Proyectos\caso1\caso2\bin\Debug\net11.0\Caso2.pdb
+C:\Users\SCPC502\Desktop\Proyectos\caso1\caso2\obj\Debug\net11.0\Caso2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SCPC502\Desktop\Proyectos\caso1\caso2\obj\Debug\net11.0\Caso2.AssemblyInfoInputs.cache
+C:\Users\SCPC502\Desktop\Proyectos\caso1\caso2\obj\Debug\net11.0\Caso2.AssemblyInfo.cs
+C:\Users\SCPC502\Desktop\Proyectos\caso1\caso2\obj\Debug\net11.0\Caso2.csproj.CoreCompileInputs.cache
+C:\Users\SCPC502\Desktop\Proyectos\caso1\Caso2\obj\Debug\net11.0\Caso2.sourcelink.json
+C:\Users\SCPC502\Desktop\Proyectos\caso1\caso2\obj\Debug\net11.0\Caso2.dll
+C:\Users\SCPC502\Desktop\Proyectos\caso1\caso2\obj\Debug\net11.0\refint\Caso2.dll
+C:\Users\SCPC502\Desktop\Proyectos\caso1\caso2\obj\Debug\net11.0\Caso2.pdb
+C:\Users\SCPC502\Desktop\Proyectos\caso1\Caso2\obj\Debug\net11.0\Caso2.genruntimeconfig.cache
+C:\Users\SCPC502\Desktop\Proyectos\caso1\Caso2\obj\Debug\net11.0\ref\Caso2.dll
+C:\Users\SCPC502\Desktop\Proyectos\caso1\Caso2\obj\Debug\net11.0\Caso2.csproj.Up2Date
